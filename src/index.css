@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Electrolize&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-roboto: 'Roboto', sans-serif;
+    --font-electro: 'Electrolize', sans-serif;
+}
+
+@layer base {
+    body {
+        font-family: 'Roboto', sans-serif;
+        background-color: black;
+    }
+}
+
+@layer utilities {
+    .font-roboto {
+        font-family: 'Roboto', sans-serif;
+    }
+
+    .font-electro {
+        font-family: 'Electrolize', sans-serif;
+    }
+
+    .neon-white {
+        color: #ffffcc;
+        text-shadow:
+            0 0 5px rgba(255, 255, 150, 1),
+            0 0 10px rgba(255, 255, 100, 1),
+            0 0 20px rgba(255, 255, 0, 0.8),
+            0 0 40px rgba(255, 255, 0, 0.6);
+        font-weight: bold;
+    }
+
+    .neon-white-soft {
+        color: #fff;
+        text-shadow:
+            0 0 10px rgba(255, 255, 255, 0.8),
+            0 0 20px rgba(255, 255, 255, 0.6),
+            0 0 30px rgba(255, 255, 255, 0.4);
+    }
+}
+
+@layer utilities {
+    .bg-nav {
+        background-color: transparent;
+    }
+}
+
+@plugin "daisyui";
